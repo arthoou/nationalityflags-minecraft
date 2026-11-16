@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "net.mcreator.nationality.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "flags.refmap.json",
+  "mixins": [
+    "PlayerTabOverlayNameMixin",
+    "EntityRendererNameTagMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

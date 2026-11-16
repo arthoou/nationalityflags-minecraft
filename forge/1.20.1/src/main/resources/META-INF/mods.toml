@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT License"
+
+[[mods]]
+modId="nationalityflags"
+version="2.6"
+displayName="Nationality Flags"
+displayURL="https://www.curseforge.com/members/arthou/projects"
+logoFile="logo.png"
+credits="Feito por arthou"
+authors="arthou"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+[[dependencies.nationalityflags]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

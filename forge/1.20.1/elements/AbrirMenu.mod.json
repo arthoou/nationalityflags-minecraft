@@ -1,0 +1,12 @@
+{
+  "_fv": 79,
+  "_type": "keybind",
+  "definition": {
+    "triggerKey": "M",
+    "keyBindingName": "Open Flags Menu",
+    "keyBindingCategoryKey": "misc",
+    "onKeyPressed": {
+      "name": "AbrirMenuNovoProcedure"
+    }
+  }
+}

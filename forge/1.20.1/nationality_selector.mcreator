@@ -1,0 +1,1110 @@
+{
+  "mod_elements": [
+    {
+      "name": "AbrirMenu",
+      "type": "keybind",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "abrir_menu",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/nationality/network/AbrirMenuMessage.java"
+        ]
+      },
+      "path": "~/Menu"
+    },
+    {
+      "name": "SetupProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "setup_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/SetupProcedureProcedure.java"
+        ]
+      },
+      "path": "~/Comandos/procedures"
+    },
+    {
+      "name": "Setup",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "setup",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/nationality/command/SetupCommand.java"
+        ]
+      },
+      "path": "~/Comandos"
+    },
+    {
+      "name": "HelpProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "help_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/HelpProcedureProcedure.java"
+        ]
+      },
+      "path": "~/Comandos/procedures"
+    },
+    {
+      "name": "Help",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "help",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/nationality/command/HelpCommand.java"
+        ]
+      },
+      "path": "~/Comandos"
+    },
+    {
+      "name": "AbrirMenuNovoProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "abrir_menu_novo_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/AbrirMenuNovoProcedureProcedure.java"
+        ]
+      },
+      "path": "~/Menu"
+    },
+    {
+      "name": "Algeria",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "algeria",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/AlgeriaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Andorra",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "andorra",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/AndorraProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Argentina",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "argentina",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/ArgentinaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Australia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "australia",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/AustraliaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Bolivia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bolivia",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/BoliviaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Brasil",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "brasil",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/BrasilProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Canada",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "canada",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/CanadaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Chile",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chile",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/ChileProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Colombia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "colombia",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/ColombiaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Drc",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "drc",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/DrcProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Inglaterra",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "inglaterra",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/InglaterraProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Finlandia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "finlandia",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/FinlandiaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Franca",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "franca",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/FrancaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Alemanha",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alemanha",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/AlemanhaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Honduras",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "honduras",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/HondurasProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "India",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "india",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/IndiaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Italia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "italia",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/ItaliaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Japao",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "japao",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/JapaoProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Mexico",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "mexico",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/MexicoProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Paises",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paises",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/PaisesProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Noruega",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "noruega",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/NoruegaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Peru",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "peru",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/PeruProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Portugal",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "portugal",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/PortugalProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Porto",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "porto",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/PortoProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Coreia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "coreia",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/CoreiaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Espanha",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "espanha",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/EspanhaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Suica",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "suica",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/SuicaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Reino",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reino",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/ReinoProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Eua",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eua",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/EuaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Venezuela",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "venezuela",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/VenezuelaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Nickname",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nickname",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "string",
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/NicknameProcedure.java"
+        ]
+      },
+      "path": "~/Menu"
+    },
+    {
+      "name": "MenuNovo",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "menu_novo",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/nationality/client/gui/MenuNovoScreen.java",
+          "src/main/java/net/mcreator/nationality/world/inventory/MenuNovoMenu.java",
+          "src/main/java/net/mcreator/nationality/network/MenuNovoButtonMessage.java"
+        ]
+      },
+      "path": "~/Menu"
+    },
+    {
+      "name": "Model",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "model",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "entity",
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/ModelProcedure.java"
+        ]
+      },
+      "path": "~/Menu"
+    },
+    {
+      "name": "MenuNovo2",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "menu_novo_2",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/nationality/network/MenuNovo2ButtonMessage.java",
+          "src/main/java/net/mcreator/nationality/world/inventory/MenuNovo2Menu.java",
+          "src/main/java/net/mcreator/nationality/client/gui/MenuNovo2Screen.java"
+        ]
+      },
+      "path": "~/Menu"
+    },
+    {
+      "name": "Russia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "russia",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/RussiaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Austria",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "austria",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/AustriaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Ucrania",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ucrania",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/UcraniaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Polonia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "polonia",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/PoloniaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "China",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "china",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/ChinaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Turquia",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "turquia",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/TurquiaProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Uruguai",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "uruguai",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/UruguaiProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Paraguai",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "paraguai",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/ParaguaiProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Filipinas",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "filipinas",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/FilipinasProcedure.java"
+        ]
+      },
+      "path": "~/Paises"
+    },
+    {
+      "name": "Page2",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "page_2",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/Page2Procedure.java"
+        ]
+      },
+      "path": "~/Comandos/procedures"
+    },
+    {
+      "name": "Page1",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "page_1",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/nationality/procedures/Page1Procedure.java"
+        ]
+      },
+      "path": "~/Comandos/procedures"
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "gui.nationality_.seletor.button_empty": "",
+      "key.nationality_.abrir_menu": "Abrir menu de bandeiras",
+      "key.nationality_selector.abrir_menu": "Abrir menu de bandeiras",
+      "gui.nationality_selector.menu.button_empty2": "",
+      "gui.nationality_selector.menu.button_empty3": "",
+      "gui.nationality_selector.menu.button_empty": "",
+      "gui.nationality_selector.menu.button_empty1": "",
+      "key.flags.abrir_menu": "Abrir menu de bandeiras",
+      "gui.flags.menu_novo.tooltip_empty": "",
+      "key.nationalityflags.abrir_menu": "Abrir menu de bandeiras"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/nationality/NationalityflagsMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/resources/META-INF/mods.toml",
+      "src/main/java/net/mcreator/nationality/init/NationalityflagsModMenus.java",
+      "src/main/java/net/mcreator/nationality/init/NationalityflagsModScreens.java",
+      "src/main/java/net/mcreator/nationality/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/nationality/init/NationalityflagsModKeyMappings.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Menu",
+        "children": []
+      },
+      {
+        "name": "Paises",
+        "children": []
+      },
+      {
+        "name": "Comandos",
+        "children": [
+          {
+            "name": "procedures",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "nationalityflags",
+    "modName": "Nationality Flags",
+    "version": "2.4",
+    "author": "arthou",
+    "websiteURL": "https://www.curseforge.com/members/arthou/projects",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "modPicture": "logo",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.20.1",
+    "credits": "Feito por arthou",
+    "modElementsPackage": "net.mcreator.nationality"
+  },
+  "mcreatorVersion": 202500228610
+}
