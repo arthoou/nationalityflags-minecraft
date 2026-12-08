@@ -140,7 +140,7 @@ public class FlagPrefixData {
 
 	public static Component prefixFor(Entity entity) {
 		String prefix = prefixString(entity);
-		return prefix.isEmpty() ? null : Component.literal(prefix);
+		return prefix.isEmpty() ? null : Component.literal(prefix).withStyle(net.minecraft.ChatFormatting.WHITE);
 	}
 
 	public static Component decorate(Entity entity, Component displayName) {

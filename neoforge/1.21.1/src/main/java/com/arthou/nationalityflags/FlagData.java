@@ -1,5 +1,6 @@
 package com.arthou.nationalityflags;
 
+import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.world.entity.Entity;
@@ -57,12 +58,12 @@ public final class FlagData {
 
     public static Component prefixFor(List<String> countries, long gameTime) {
         FlagCountry country = activeCountry(countries, gameTime);
-        return country == null ? null : Component.literal(country.glyph + " " + SEPARATOR + " ");
+        return country == null ? null : Component.literal(country.glyph + " " + SEPARATOR + " ").withStyle(ChatFormatting.WHITE);
     }
 
     public static Component prefixFor(Entity entity) {
         FlagCountry country = activeCountry(entity);
-        return country == null ? null : Component.literal(country.glyph + " " + SEPARATOR + " ");
+        return country == null ? null : Component.literal(country.glyph + " " + SEPARATOR + " ").withStyle(ChatFormatting.WHITE);
     }
 
     public static Component decorate(Entity entity, Component name) {

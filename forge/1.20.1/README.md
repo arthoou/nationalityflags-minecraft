@@ -12,11 +12,11 @@
 
 ## Instalação
 
-Coloque o JAR `build/libs/nationality-flags 2.7.jar` na pasta `mods/` do cliente e do servidor.
+Coloque o JAR `build/libs/nationality-flags-2.7.jar` na pasta `mods/` do cliente e do servidor.
 
 | Minecraft | Loader | Java | Versão do mod |
 | --- | --- | --- | --- |
-| 1.20.1 | Forge 47.4.10 | 17 | 2.6 |
+| 1.20.1 | Forge 47.4.10 | 17 | 2.7 |
 
 ## Uso
 
@@ -40,4 +40,4 @@ Desenvolvimento e adaptação por [Arthou](https://github.com/arthoou). A base d
 java -classpath gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain build
 ```
 
-O projeto usa o Gradle Wrapper. A configuração usa o nome de artefato `modid` no Gradle. O JAR de distribuição aparece como `nationality-flags 2.7.jar`. O metadado desse JAR registra a versão 2.6.
+O projeto usa o Gradle Wrapper e gera `build/libs/nationality-flags-2.7.jar`. A versão 2.7 é usada na configuração do Gradle, no workspace MCreator e no metadado do mod.

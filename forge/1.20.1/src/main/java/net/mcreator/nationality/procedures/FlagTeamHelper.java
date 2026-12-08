@@ -50,8 +50,10 @@ public class FlagTeamHelper {
 	}
 
 	private static void refreshTabName(Entity entity) {
-		if (entity instanceof net.minecraft.server.level.ServerPlayer serverPlayer)
+		if (entity instanceof net.minecraft.server.level.ServerPlayer serverPlayer) {
+			serverPlayer.refreshDisplayName();
 			serverPlayer.refreshTabListName();
+		}
 	}
 
 	private static void command(Entity entity, String command) {

@@ -20,13 +20,23 @@ public class FlagPrefixEvents {
 		}
 	}
 
+	// Server-side display name gets the flag, so vanilla chat, chat formatting mods
+	// (QSMP Chat Format uses getDisplayName()) and singleplayer all show it.
+	@SubscribeEvent(priority = EventPriority.LOWEST)
+	public static void onNameFormat(PlayerEvent.NameFormat event) {
+		if (event.getEntity() instanceof ServerPlayer)
+			event.setDisplayname(FlagPrefixData.decorate(event.getEntity(), event.getDisplayname()));
+	}
+
 	@SubscribeEvent
 	public static void onServerTick(TickEvent.ServerTickEvent event) {
 		if (event.phase != TickEvent.Phase.END || event.getServer().getTickCount() % 40 != 0)
 			return;
 		for (ServerPlayer player : event.getServer().getPlayerList().getPlayers()) {
-			if (FlagPrefixData.selectedCount(player) > 1)
+			if (FlagPrefixData.selectedCount(player) > 1) {
+				player.refreshDisplayName();
 				player.refreshTabListName();
+			}
 		}
 	}
 
@@ -34,6 +44,7 @@ public class FlagPrefixEvents {
 	public static void onPlayerClone(PlayerEvent.Clone event) {
 		copyFlagTags(event.getOriginal(), event.getEntity());
 		if (event.getEntity() instanceof ServerPlayer serverPlayer) {
+			serverPlayer.refreshDisplayName();
 			serverPlayer.refreshTabListName();
 			FlagTeamHelper.syncToClient(serverPlayer);
 		}
@@ -42,6 +53,7 @@ public class FlagPrefixEvents {
 	@SubscribeEvent
 	public static void onPlayerLogin(PlayerEvent.PlayerLoggedInEvent event) {
 		if (event.getEntity() instanceof ServerPlayer serverPlayer) {
+			serverPlayer.refreshDisplayName();
 			serverPlayer.refreshTabListName();
 			FlagTeamHelper.syncToClient(serverPlayer);
 		}

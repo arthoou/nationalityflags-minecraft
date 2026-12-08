@@ -2,6 +2,7 @@ package com.arthou.nationalityflags;
 
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.api.distmarker.Dist;
+import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.loading.FMLLoader;
@@ -20,6 +21,7 @@ public final class NationalityFlags {
         NeoForge.EVENT_BUS.addListener(FlagServerEvents::onPlayerChangedDimension);
         NeoForge.EVENT_BUS.addListener(FlagServerEvents::onPlayerClone);
         NeoForge.EVENT_BUS.addListener(FlagServerEvents::onTabListNameFormat);
+        NeoForge.EVENT_BUS.addListener(EventPriority.LOWEST, FlagServerEvents::onNameFormat);
         NeoForge.EVENT_BUS.addListener(FlagServerEvents::onServerTick);
         NeoForge.EVENT_BUS.addListener(FlagCommands::register);
 

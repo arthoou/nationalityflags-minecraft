@@ -3,8 +3,8 @@ plugins {
     id 'net.neoforged.moddev.legacyforge' version '2.0.115'
 }
 
-version = '1.0'
-base.archivesName = "modid"
+version = '2.9.1'
+base.archivesName = "nationality-flags"
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
@@ -56,6 +56,7 @@ dependencies {
 }
 
 jar {
+    manifest.attributes("Implementation-Version": project.version)
     if (file("src/main/resources/flags.mixins.json").exists()) {
         manifest.attributes([
                 "MixinConfigs": "flags.mixins.json"

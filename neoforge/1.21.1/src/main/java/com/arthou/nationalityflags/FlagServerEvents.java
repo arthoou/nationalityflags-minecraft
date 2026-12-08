@@ -56,6 +56,14 @@ public final class FlagServerEvents {
         }
     }
 
+    // Server-side display name gets the flag, so vanilla chat, chat formatting mods
+    // (QSMP Chat Format uses getDisplayName()) and singleplayer all show it.
+    public static void onNameFormat(PlayerEvent.NameFormat event) {
+        if (event.getEntity() instanceof ServerPlayer player) {
+            event.setDisplayname(FlagData.decorate(player, event.getDisplayname()));
+        }
+    }
+
     public static void onTabListNameFormat(PlayerEvent.TabListNameFormat event) {
         if (!(event.getEntity() instanceof ServerPlayer player)) {
             return;

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.arthou.nationalityflags.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityRendererMixin",
+    "PlayerTabOverlayMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

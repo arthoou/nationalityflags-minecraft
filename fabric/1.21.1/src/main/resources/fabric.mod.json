@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "nationalityflags",
+  "version": "${version}",
+  "name": "Nationality Flags",
+  "description": "Nationality flag prefixes for player names.",
+  "authors": [
+    "arthou"
+  ],
+  "license": "All Rights Reserved",
+  "icon": "assets/nationalityflags/textures/logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.arthou.nationalityflags.NationalityFlags"
+    ],
+    "client": [
+      "com.arthou.nationalityflags.FlagClientBootstrap"
+    ]
+  },
+  "mixins": [
+    "nationalityflags.mixins.json",
+    {
+      "config": "nationalityflags.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": ">=0.107.0+1.21.1",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
